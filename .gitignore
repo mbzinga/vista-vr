@@ -1,3 +1,34 @@
+# Node / Next.js
+.next/
+.turbo/
+node_modules/
+dist/
+build/
+
+# Env files
+.env*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Firebase local and build outputs
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+storage-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Sitemap output
+public/sitemap*.xml
+public/robots.txt
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies

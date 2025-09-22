@@ -14,7 +14,7 @@ const Schema = z.object({
   role: z.string().min(2),
   email: z.string().email(),
   message: z.string().min(10),
-  consent: z.literal(true, { errorMap: () => ({ message: "Consent is required" }) }),
+  consent: z.boolean().refine((v) => v === true, { message: "Consent is required" }),
   honey: z.string().optional(),
 });
 type FormValues = z.infer<typeof Schema>;
